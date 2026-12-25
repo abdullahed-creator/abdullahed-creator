@@ -1,14 +1,12 @@
 # Hi, I'm @abdullahed-creator 👋
 
-I'm a website developer working with **HTML** and **CSS**.
+**Full-stack web developer and forex trader**
 
-## Project
+I build clean, mobile-friendly websites. Outside code, I trade the forex market, where I've learned to value patience, discipline and managing risk.
 
-**[The Danfo Project](https://github.com/abdullahed-creator/The-Danfo-Project-)**: a website for a transport platform serving passengers, drivers, route agents and marketers.
+## Featured project
+**[The Danfo Project](https://abdullahed-creator.github.io/The-Danfo-Project-/)**: a transport website for passengers, drivers, route agents and marketers (front-end demo).
 
 ## Let's work together
-
-I'm looking to collaborate with website designers.
-
 - Phone / WhatsApp: 08129521861
 - Email: femillions1@gmail.com
