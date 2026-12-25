@@ -1,8 +1,6 @@
 <div align="center">
 
-# Hi there, I'm Abdullahed 👋
-
-### Full-stack web developer &nbsp;|&nbsp; Forex trader
+![Abdullahed, full-stack web developer and forex trader](banner.svg)
 
 I build clean, mobile-friendly websites, and I bring patience and discipline to everything I do.
 
